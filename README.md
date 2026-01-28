@@ -36,7 +36,7 @@ Projects and exercises in this repository include:
 ## Notes
 This repository represents **general and foundational coursework**.
 
-Core machine learning, artificial intelligence, and production-oriented projects — including applied ML models, generative AI systems, and end-to-end pipelines — are maintained in a **separate dedicated repository**.
+Core machine learning, artificial intelligence, and production-oriented projects; including applied ML models, generative AI systems, and end-to-end pipelines, are maintained in a **separate dedicated repository**.
 
 ➡️ Visit my GitHub profile to explore advanced AI and ML projects.
 
