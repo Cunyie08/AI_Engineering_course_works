@@ -1,7 +1,7 @@
 # Data Science & AI Engineering Coursework
 
 ## Overview
-This repository contains general coursework completed as part of my Data Science Master’s program and AI Engineering Fellowship. It focuses on foundational programming, data handling, and analytical concepts that support my core machine learning and artificial intelligence projects.
+This repository contains general coursework completed as part of my AI Engineering Fellowship. It focuses on foundational programming, data handling, and analytical concepts that support my core machine learning and artificial intelligence projects.
 
 The work here reflects structured learning, experimentation, and skill development across Python programming and data analysis workflows.
 
